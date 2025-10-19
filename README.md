@@ -1,20 +1,16 @@
 # LibroManager
+**Author:** Ege Germen
 
-**Yazar:** Ege Germen
+## Description
+LibroManager is a Java-based desktop application developed to manage various reading materials (books, magazines, e-books, etc.). The application features a graphical interface built using Swing and file-based data persistence. This project offers an extensible and easily maintainable structure using object-oriented programming (OOP) design principles.
 
-## Açıklama
+## Features
+- Ability to add different types of reading materials (Book, Novel, Magazine, Technical Journal, Textbook, Comic Book, E-Book).
+- Dynamically changing user interface based on material type.
+- Saving added materials to a text file (`books.txt`).
+- Managing basic material information (title, page count, publisher) and type-specific information (author, genre, etc.).
 
-LibroManager, çeşitli okuma materyallerini (kitaplar, dergiler, e-kitaplar vb.) yönetmek için geliştirilmiş bir Java tabanlı bir masaüstü uygulamasıdır. Uygulama, Swing kullanılarak oluşturulmuş bir grafik arayüze ve dosya tabanlı veri kalıcılığına sahiptir. Bu proje, nesne yönelimli programlama (OOP) tasarım prensiplerini kullanarak genişletilebilir ve bakımı kolay bir yapı sunar.
-
-## Özellikler
-
-- Farklı türde okuma materyalleri ekleyebilme (Kitap, Roman, Dergi, Teknik Dergi, Ders Kitabı, Çizgi Roman, E-Kitap).
-- Materyal türüne göre dinamik olarak değişen kullanıcı arayüzü.
-- Eklenen materyalleri bir metin dosyasına (`books.txt`) kaydetme .
-- Temel materyal bilgilerini (başlık, sayfa sayısı, yayıncı) ve türe özgü bilgileri (yazar, tür, vb.) yönetme.
-
-## Sınıf Diyagramı
-
+## Class Diagram
 ```
 [ReadingMaterial] (Abstract)
     - title: String
@@ -61,28 +57,25 @@ LibroManager, çeşitli okuma materyallerini (kitaplar, dergiler, e-kitaplar vb.
     + main(args: String[]): void
 ```
 
-## Nasıl Derlenir ve Çalıştırılır
+## How to Compile and Run
+You can follow these steps to compile and run the project:
 
-Projeyi derlemek ve çalıştırmak için aşağıdaki adımları izleyebilirsiniz:
-
-1.  **Derleme:**
-    Tüm `.java` dosyalarını derlemek için terminalde veya komut istemcisinde aşağıdaki komutu çalıştırın:
+1.  **Compilation:**
+    To compile all `.java` files, run the following command in the terminal or command prompt:
     ```bash
     javac *.java
     ```
 
-2.  **Çalıştırma:**
-    Uygulamayı çalıştırmak için iki seçeneğiniz vardır:
-
-    *   **Grafik Arayüz (GUI):**
-        Kullanıcı arayüzünü başlatmak için aşağıdaki komutu çalıştırın:
+2.  **Running:**
+    You have two options to run the application:
+    *   **Graphical User Interface (GUI):**
+        To launch the user interface, run the following command:
         ```bash
         java ReadingMaterialUI
         ```
-
-    *   **Test Sınıfı:**
-        Önceden tanımlanmış test verilerini kullanarak programın temel işlevselliğini test etmek için aşağıdaki komutu çalıştırın:
+    *   **Test Class:**
+        To test the basic functionality of the program using predefined test data, run the following command:
         ```bash
         java Test
         ```
-        Bu komut, `books.txt` dosyasına birkaç örnek materyal ekleyecektir.
+        This command will add several sample materials to the `books.txt` file.
